@@ -1,0 +1,29 @@
+{
+  "url": "http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+  "mime_type": "video/mp4",
+  "size": 2498125,
+  "timestamp": "20260314T000311Z",
+  "filepath": "20260314T000218Z_HA2C7G2F/20260314T000311Z_commondatastorage.googleapis.com_gtv-videos-bucket_sample_ForBiggerBlazes.mp4.mp4",
+  "response_headers": {
+    "Content-Type": "video/mp4",
+    "X-GUploader-UploadID": "AGQBYWxdOXE06ZxVU84tyPoBLfmRXhRmweLG-yzTmTivtNXL9XDM65DfmuB1G61mjO2ew36N21f47P4",
+    "Expires": "Sat, 14 Mar 2026 01:03:11 GMT",
+    "Date": "Sat, 14 Mar 2026 00:03:11 GMT",
+    "Cache-Control": "public, max-age=3600",
+    "Last-Modified": "Thu, 05 Dec 2013 18:49:57 GMT",
+    "ETag": "\"cbb40115f97940b2ebef0c0bfe745c74\"",
+    "x-goog-generation": "1386269397311000",
+    "x-goog-metageneration": "2",
+    "x-goog-stored-content-encoding": "identity",
+    "x-goog-stored-content-length": "2498125",
+    "x-goog-hash": "crc32c=CxOzUg==, md5=y7QBFfl5QLLr7wwL/nRcdA==",
+    "x-goog-storage-class": "STANDARD",
+    "Accept-Ranges": "bytes",
+    "Content-Length": "2498125",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Expose-Headers": "origin, range",
+    "Server": "UploadServer"
+  },
+  "device_serial": "HA2C7G2F",
+  "session_id": "20260314T000218Z_HA2C7G2F"
+}

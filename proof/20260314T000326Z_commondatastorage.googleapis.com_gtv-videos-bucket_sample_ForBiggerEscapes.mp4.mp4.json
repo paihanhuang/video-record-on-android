@@ -1,0 +1,30 @@
+{
+  "url": "http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+  "mime_type": "video/mp4",
+  "size": 2299653,
+  "timestamp": "20260314T000326Z",
+  "filepath": "20260314T000218Z_HA2C7G2F/20260314T000326Z_commondatastorage.googleapis.com_gtv-videos-bucket_sample_ForBiggerEscapes.mp4.mp4",
+  "response_headers": {
+    "X-GUploader-UploadID": "AGQBYWxBERVlUFZjcmLmah0U-xtjtt7LFIbV8uPs9RC3Fohdgd1vKhJ1sdmnO_llyYP7Unu1FgoqpfA",
+    "x-goog-generation": "1386269403209000",
+    "x-goog-metageneration": "2",
+    "x-goog-stored-content-encoding": "identity",
+    "x-goog-stored-content-length": "2299653",
+    "x-goog-hash": "crc32c=pKNslg==, md5=Xs1I2HKgBsw4juXEkqnhHw==",
+    "x-goog-storage-class": "STANDARD",
+    "Accept-Ranges": "bytes",
+    "Content-Length": "2299653",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Expose-Headers": "origin, range",
+    "Server": "UploadServer",
+    "Date": "Sat, 14 Mar 2026 00:03:26 GMT",
+    "Expires": "Sat, 14 Mar 2026 01:03:26 GMT",
+    "Cache-Control": "public, max-age=3600",
+    "Last-Modified": "Thu, 05 Dec 2013 18:50:03 GMT",
+    "ETag": "\"5ecd48d872a006cc388ee5c492a9e11f\"",
+    "Content-Type": "video/mp4",
+    "Age": "0"
+  },
+  "device_serial": "HA2C7G2F",
+  "session_id": "20260314T000218Z_HA2C7G2F"
+}
